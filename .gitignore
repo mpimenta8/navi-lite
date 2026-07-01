@@ -1,0 +1,14 @@
+# Secrets — never commit these
+.env
+.env.*
+*.key
+*.pem
+
+# Memory hook counter (built in Gate 4) — machine-local state, not shared
+.claude/hooks/.memory-counter*
+
+# OS / editor cruft
+.DS_Store
+*.swp
+.idea/
+.vscode/

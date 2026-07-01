@@ -1,0 +1,22 @@
+{
+  "//": "GOVERNANCE-AS-CODE. This file is your permission boundary — the agent cannot take an action that isn't allowed here; it stops and asks instead. Notice the split: reading/writing FILES is open (files are the whole point), but the SHELL is gated to a short list of safe commands. Try asking the agent to run something not on the list (like 'curl example.com') and watch it ask permission first. That prompt IS governance. Add rules as you come to trust more actions. There is intentionally NO 'hooks' block yet — you'll add one live in Gate 4.",
+  "permissions": {
+    "allow": [
+      "Read",
+      "Edit",
+      "Write",
+      "WebFetch",
+      "AskUserQuestion",
+      "Bash(ls *)",
+      "Bash(cat *)",
+      "Bash(grep *)",
+      "Bash(rg *)",
+      "Bash(find *)",
+      "Bash(git status)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git diff *)",
+      "Bash(git log *)"
+    ]
+  }
+}
